@@ -1,3 +1,4 @@
 my first git practice
 learning git commands
 practicing branches
+done the setup in new laptop
